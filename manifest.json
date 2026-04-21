@@ -1,0 +1,24 @@
+{
+  "name": "LetoAI - 国内领先的AI技术解决方案提供商",
+  "short_name": "LetoAI",
+  "description": "LetoAI是国内领先的AI技术解决方案提供商，专注AI营销、AI教育、全球AI工具三大领域，助力企业数字化转型。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#F75C03",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ]
+}
